@@ -1,0 +1,39 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Ad-hoc screenshots / visual-QA captures (real assets live in frontend/public/)
+frontend/*.png
+
+# Node
+node_modules/
+frontend/dist/
+*.tsbuildinfo
+*.log
+
+# Python
+.venv/
+pipeline/.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Raw corpora & validation wordlists (large, re-downloadable)
+data/raw/
+
+# Pipeline intermediates (regenerable; curation/enrichment worksheets are working files)
+data/intermediate/
+
+# Claude Code (agent instructions & local config; kept out of the repo)
+CLAUDE.md
+CLAUDE.local.md
+.claude/

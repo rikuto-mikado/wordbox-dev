@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#09090b" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="description" content="Lexflare — fast, focused academic English vocabulary training. No sign-up, no review backlog." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="Lexflare" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black" />
+    <link rel="preload" href="/data/manifest.json" as="fetch" crossorigin="anonymous" />
+    <title>Lexflare — Academic Vocabulary Studio</title>
+    <script>
+      // Apply the saved theme before first paint (no flash of the wrong theme). Key: see src/services/prefs.ts.
+      try {
+        if (localStorage.getItem("wordbox:theme") === "light") {
+          document.documentElement.dataset.theme = "light";
+          document.querySelector('meta[name="theme-color"]').setAttribute("content", "#f8f8fa");
+        }
+      } catch (e) {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <noscript>Lexflare needs JavaScript enabled to run.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
